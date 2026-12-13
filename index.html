@@ -1,1 +1,70 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaAI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span>✦</span> NovaAI</div>
+      <button class="new-chat" onclick="newChat()">＋ New Chat</button>
+      <p class="section-label">AI WORKSPACE</p>
+      <nav id="tools">
+        <button class="tool active" data-tool="AI Chat">✦ AI Chat</button>
+        <button class="tool" data-tool="AI Writer">✎ AI Writer</button>
+        <button class="tool" data-tool="Code Assistant">⌘ Code Assistant</button>
+        <button class="tool" data-tool="Summarizer">≡ Summarizer</button>
+        <button class="tool" data-tool="Translator">文 Translator</button>
+        <button class="tool" data-tool="Study Assistant">▤ Study Assistant</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="avatar">N</div>
+        <div><strong>NovaAI User</strong><small>Free workspace</small></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <span>Workspace / <strong id="toolTitle">AI Chat</strong></span>
+        <span class="free">● FREE ACCESS</span>
+      </header>
+
+      <section class="workspace">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow">✦ YOUR ALL-IN-ONE AI WORKSPACE</div>
+          <h1>What can I help<br><span>you create today?</span></h1>
+          <p>Write, learn, build and explore — all in one place.</p>
+
+          <div class="cards">
+            <button class="card" data-tool="AI Chat"><b>✦</b><strong>AI Chat</strong><small>Ask questions and explore ideas.</small></button>
+            <button class="card" data-tool="AI Writer"><b>✎</b><strong>AI Writer</strong><small>Create articles and content.</small></button>
+            <button class="card" data-tool="Code Assistant"><b>⌘</b><strong>Code Assistant</strong><small>Write and understand code.</small></button>
+            <button class="card" data-tool="Summarizer"><b>≡</b><strong>Summarizer</strong><small>Understand long documents.</small></button>
+            <button class="card" data-tool="Translator"><b>文</b><strong>Translator</strong><small>Translate different languages.</small></button>
+            <button class="card" data-tool="Study Assistant"><b>▤</b><strong>Study Assistant</strong><small>Learn difficult topics.</small></button>
+          </div>
+        </div>
+
+        <div class="messages" id="messages"></div>
+
+        <div class="composer">
+          <textarea id="prompt" placeholder="Message NovaAI..." rows="2"></textarea>
+          <div class="composer-bottom">
+            <small>NovaAI may make mistakes. Check important information.</small>
+            <button id="send">↑ Send</button>
+          </div>
+        </div>
+        <div class="footnote">NovaAI · Your everyday AI workspace</div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
+
